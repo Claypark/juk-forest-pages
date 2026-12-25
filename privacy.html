@@ -1,115 +1,199 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보 처리방침 - 대나무숲</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: #0A0F0D;
-            color: #E8F5E9;
-            line-height: 1.6;
-            padding: 20px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        h1 {
-            color: #4CAF50;
-            margin-bottom: 24px;
-            font-size: 24px;
-        }
-        h2 {
-            color: #81C784;
-            margin: 24px 0 12px;
-            font-size: 18px;
-        }
-        p, li {
-            color: #A5D6A7;
-            margin-bottom: 12px;
-        }
-        ul { padding-left: 20px; }
-        .highlight {
-            background: rgba(76, 175, 80, 0.1);
-            border: 1px solid rgba(76, 175, 80, 0.2);
-            border-radius: 8px;
-            padding: 16px;
-            margin-bottom: 24px;
-        }
-        .footer {
-            margin-top: 40px;
-            text-align: center;
-            color: #6B7B6E;
-            font-size: 12px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>개인정보 처리방침 - 대나무숲</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0A0F0D; color: #E8F5E9; line-height: 1.65; padding: 20px; max-width: 800px; margin: 0 auto; word-break: keep-all; overflow-wrap: anywhere; }
+h1 { color: #4CAF50; margin-bottom: 16px; font-size: 24px; line-height: 1.35; }
+h2 { color: #81C784; margin: 24px 0 12px; font-size: 18px; }
+p, li, td, th { color: #A5D6A7; }
+p, li { margin-bottom: 12px; }
+ul, ol { padding-left: 20px; }
+strong { color: #C8E6C9; }
+a { color: #4CAF50; }
+nav { display: flex; gap: 24px; margin-bottom: 20px; }
+nav a { padding: 12px 0; }
+.new { background: rgba(76, 175, 80, 0.12); border-radius: 12px; padding: 20px 20px 8px; margin-bottom: 16px; }
+.new h2 { margin-top: 0; }
+article { padding-top: 40px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; }
+th { color: #C8E6C9; }
+.date { color: #8FA392; font-size: 14px; }
+</style>
 </head>
 <body>
-    <h1>🎋 대나무숲 개인정보 처리방침</h1>
-    
-    <div class="highlight">
-        대나무숲은 이용자의 개인정보를 최소한으로 수집하며, 익명성을 최우선으로 보호합니다.
-    </div>
-
-    <h2>1. 수집하는 개인정보 항목</h2>
-    <p>앱은 서비스 제공을 위해 다음 정보를 수집합니다:</p>
-    <ul>
-        <li><strong>기기 식별자 (해시 처리됨)</strong><br>
-            수집 목적: 글 작성자 식별, 중복 반응 방지<br>
-            원본 정보는 저장되지 않으며, 복호화가 불가능한 해시값만 저장됩니다.</li>
-        <li><strong>푸시 알림 토큰</strong><br>
-            수집 목적: 알림 발송<br>
-            알림 권한을 거부하면 수집되지 않습니다.</li>
-        <li><strong>글 내용</strong><br>
-            수집 목적: 서비스 제공<br>
-            24시간 후 자동 삭제됩니다. 비공개 글은 서버에 저장되지 않습니다.</li>
-    </ul>
-
-    <h2>2. 개인정보의 보유 및 이용 기간</h2>
-    <ul>
-        <li>글 내용: 작성 후 24시간</li>
-        <li>기기 식별자: 서비스 이용 기간</li>
-        <li>푸시 토큰: 서비스 이용 기간</li>
-    </ul>
-    <p>앱 삭제 시 기기에 저장된 모든 정보가 삭제됩니다.</p>
-
-    <h2>3. 개인정보의 제3자 제공</h2>
-    <p>앱은 다음의 경우를 제외하고 개인정보를 제3자에게 제공하지 않습니다:</p>
-    <ul>
-        <li>법령에 의해 요구되는 경우</li>
-        <li>서비스 제공을 위한 필수적인 경우 (아래 참조)</li>
-    </ul>
-
-    <h2>4. 외부 서비스 이용</h2>
-    <p>앱은 다음 외부 서비스를 이용합니다:</p>
-    <ul>
-        <li><strong>Firebase (Google)</strong><br>
-            용도: 데이터 저장, 푸시 알림<br>
-            <a href="https://firebase.google.com/support/privacy" style="color: #4CAF50;">개인정보처리방침</a></li>
-        <li><strong>Google AdMob</strong><br>
-            용도: 광고 표시<br>
-            광고 ID가 수집될 수 있습니다.<br>
-            <a href="https://policies.google.com/privacy" style="color: #4CAF50;">개인정보처리방침</a></li>
-    </ul>
-
-    <h2>5. 이용자의 권리</h2>
-    <ul>
-        <li>앱 삭제를 통해 언제든지 서비스 이용을 중단할 수 있습니다.</li>
-        <li>앱 삭제 시 기기에 저장된 모든 데이터가 삭제됩니다.</li>
-        <li>서버에 저장된 글은 24시간 후 자동 삭제됩니다.</li>
-    </ul>
-
-    <h2>6. 개인정보 보호책임자</h2>
-    <p>앱의 개인정보 관련 문의사항은 아래로 연락해주세요:</p>
-    <p>이메일: claypark12@gmail.com</p>
-
-    <h2>7. 방침의 변경</h2>
-    <p>본 방침은 변경될 수 있으며, 변경 시 앱 내 공지를 통해 안내됩니다.</p>
-
-    <div class="footer">
-        시행일: 2026년 1월 1일<br>
-        © 2026 대나무숲
-    </div>
+<nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#es">Español</a></nav>
+<section class="new" lang="ko">
+<h2>바뀐 것 (2027년 1월 8일 시행)</h2>
+<ul>
+<li>전부터 쓰고 있었지만 이 글에 빠져 있던 것을 적었습니다. 알림 서버(Supabase), 이용 통계(Google Analytics), 오류 기록(Firebase Crashlytics), 커피 후원 결제입니다.</li>
+<li>정보가 보관되는 나라와 기간을 적었습니다.</li>
+<li>문의 메일이 clpak@clpak.dev로 바뀌었습니다.</li>
+<li>영어와 스페인어 글을 더했습니다.</li>
+</ul>
+</section>
+<section class="new" lang="en">
+<h2>What changed (effective January 8, 2027)</h2>
+<ul>
+<li>We added services that the app was already using but this policy did not mention: our notification server (Supabase), usage statistics (Google Analytics), crash reports (Firebase Crashlytics) and coffee support payments.</li>
+<li>We added where information is kept and for how long.</li>
+<li>Our contact email is now clpak@clpak.dev.</li>
+<li>We added English and Spanish versions.</li>
+</ul>
+</section>
+<section class="new" lang="es">
+<h2>Qué ha cambiado (en vigor desde el 8 de enero de 2027)</h2>
+<ul>
+<li>Añadimos servicios que la app ya usaba y que esta política no mencionaba: nuestro servidor de notificaciones (Supabase), las estadísticas de uso (Google Analytics), los informes de errores (Firebase Crashlytics) y los pagos de apoyo con un café.</li>
+<li>Añadimos dónde se guarda la información y durante cuánto tiempo.</li>
+<li>Nuestro correo de contacto ahora es clpak@clpak.dev.</li>
+<li>Añadimos las versiones en inglés y español.</li>
+</ul>
+</section>
+<article id="ko" lang="ko">
+<h1>대나무숲 개인정보 처리방침</h1>
+<p>대나무숲은 회원가입 없이 쓰는 익명 앱입니다. 이름, 이메일, 전화번호를 묻지 않습니다.</p>
+<h2>1. 다루는 정보</h2>
+<ul>
+<li><strong>외친 글</strong><br>글 내용, 쓴 시각, 앱이 만든 무작위 번호를 서버에 저장해 다른 이용자에게 글 내용을 보여 줍니다.</li>
+<li><strong>땅에 묻은 글</strong><br>글 내용은 휴대폰에도 서버에도 저장하지 않습니다. 모두가 묻은 횟수만 하나 더합니다.</li>
+<li><strong>앱이 만든 무작위 번호</strong><br>앱을 처음 쓸 때 만들어집니다. 내 글을 구분하고 같은 반응이 두 번 달리지 않게 하는 데 씁니다. 휴대폰의 고유 번호가 아닙니다.</li>
+<li><strong>반응과 신고</strong><br>어느 글에 어떤 반응이나 신고를 남겼는지와 내가 받은 반응 수를 무작위 번호와 함께 저장합니다.</li>
+<li><strong>알림 정보</strong><br>알림을 허용하면 알림 토큰, 휴대폰 종류(iOS 또는 Android), 언어, 시간대를 저장해 알림을 보내는 데 씁니다. 허용하지 않으면 저장하지 않습니다.</li>
+<li><strong>이용 통계</strong><br>글을 썼는지와 글자 수, 본 글의 번호, 고른 반응의 종류, 광고를 본 것, 커피 후원 상품, 본 화면, 기기 모델과 운영체제, 언어, 대략적인 지역을 모아 앱을 고치는 데 씁니다. 글 내용은 보내지 않습니다.</li>
+<li><strong>오류 기록</strong><br>앱이 멈추거나 오류가 나면 오류 내용, 시각, 기기 모델과 상태, 앱 버전을 보내 고치는 데 씁니다.</li>
+<li><strong>광고 정보</strong><br>광고를 보여 주는 데 광고 식별자, IP 주소, 기기 정보, 광고를 보거나 누른 기록이 쓰입니다. iPhone에서는 추적을 허용한 때에만 광고 식별자를 씁니다.</li>
+<li><strong>결제</strong><br>커피 후원은 App Store나 Google Play가 처리합니다. 저희는 카드 번호 같은 결제 정보를 받지 않습니다.</li>
+</ul>
+<h2>2. 보관하는 기간</h2>
+<ul>
+<li>외친 글: 24시간 뒤 앱에서 보이지 않고, 서버에서는 보통 그 뒤 하루 안에 지워집니다. 내 글은 그 전에도 직접 지울 수 있습니다.</li>
+<li>반응과 신고: 글이 지워질 때 함께 지웁니다. 글 내용이 없는 기록 일부는 더 남을 수 있습니다.</li>
+<li>무작위 번호와 받은 반응 수: 서비스를 제공하는 동안</li>
+<li>알림 정보: 서비스를 제공하는 동안. 앱 설정에서 알림을 끄면 반응 알림에 쓰는 토큰은 지우고, 알림 서버에는 받지 않는다는 표시와 함께 남습니다.</li>
+<li>오류 기록: 90일</li>
+<li>이용 통계와 광고 정보: Google의 정책과 보관 설정에 따릅니다.</li>
+</ul>
+<h2>3. 정보를 맡아 처리하는 곳</h2>
+<table>
+<tr><th>회사와 나라</th><th>하는 일</th></tr>
+<tr><td>Google Firebase<br>한국(글, 반응, 알림 토큰), 미국<br><a href="https://firebase.google.com/support/privacy">개인정보 안내</a></td><td>글과 반응 저장, 알림 보내기, 이용 통계, 오류 기록</td></tr>
+<tr><td>Supabase<br>싱가포르<br><a href="https://supabase.com/privacy">개인정보 안내</a></td><td>알림 토큰, 휴대폰 종류, 언어, 시간대 저장. 설정 화면의 다른 앱 소개 목록</td></tr>
+<tr><td>Google AdMob<br>미국<br><a href="https://policies.google.com/privacy">개인정보 안내</a></td><td>광고 보여 주기</td></tr>
+<tr><td>Apple, Google Play<br>미국<br><a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></td><td>커피 후원 결제</td></tr>
+</table>
+<p>이 밖에는 법령에 따라 요구받은 때를 빼고 다른 곳에 정보를 주지 않습니다.</p>
+<h2>4. 이용자가 할 수 있는 것</h2>
+<ul>
+<li>내 글에서 외친 글을 바로 지울 수 있습니다.</li>
+<li>앱 설정에서 알림을 끌 수 있습니다.</li>
+<li>휴대폰 설정에서 광고 추적을 끄거나 광고 식별자를 지울 수 있습니다.</li>
+<li>앱을 지우면 휴대폰에 저장된 정보가 함께 지워집니다.</li>
+<li>보관된 정보를 보거나 지워 달라고 메일로 요청할 수 있습니다.</li>
+</ul>
+<h2>5. 개인정보 보호책임자와 문의</h2>
+<p>박정수 (CLPAK)<br><a href="mailto:clpak@clpak.dev">clpak@clpak.dev</a></p>
+<h2>6. 방침의 변경</h2>
+<p>이 방침이 바뀌면 시행하기 전에 앱 안에서 알립니다.</p>
+<p class="date">시행일: 2027년 1월 8일 (이전 방침 시행일: 2026년 1월 1일)</p>
+</article>
+<article id="en" lang="en">
+<h1>Bamboo Forest Privacy Policy</h1>
+<p>Bamboo Forest is an anonymous app with no sign-up. We do not ask for your name, email address or phone number.</p>
+<h2>1. Information we handle</h2>
+<ul>
+<li><strong>Posts you shout</strong><br>We store the text, the time and a random number made by the app on our server, and show the text to other users.</li>
+<li><strong>Posts you bury</strong><br>The text is not stored on your phone or on any server. We only add one to the total number of buried posts.</li>
+<li><strong>Random number made by the app</strong><br>It is created when you first use the app. We use it to recognize your own posts and to prevent duplicate reactions. It is not your phone's hardware identifier.</li>
+<li><strong>Reactions and reports</strong><br>We store which posts you reacted to or reported, and how many reactions you received, together with the random number.</li>
+<li><strong>Notification details</strong><br>If you allow notifications, we store your notification token, phone type (iOS or Android), language and time zone to send them. If you do not allow notifications, we do not store these.</li>
+<li><strong>Usage statistics</strong><br>To improve the app we collect whether you wrote a post and its length, the ID of posts you view, the type of reactions you choose, ads you watch, the coffee product you choose, screens you view, device model and operating system, language and approximate region. The text of your posts is not sent.</li>
+<li><strong>Crash reports</strong><br>If the app stops or has an error, it sends the error details, time, device model and state, and app version so we can fix it.</li>
+<li><strong>Advertising information</strong><br>Advertising identifier, IP address, device information and ad views or taps are used to show ads. On iPhone, the advertising identifier is used only if you allow tracking.</li>
+<li><strong>Payments</strong><br>Coffee support is processed by the App Store or Google Play. We do not receive payment details such as card numbers.</li>
+</ul>
+<h2>2. How long we keep it</h2>
+<ul>
+<li>Posts you shout: hidden in the app after 24 hours and usually deleted from the server within a day after that. You can delete your own posts sooner.</li>
+<li>Reactions and reports: deleted together with the post. Some records without any post text may remain longer.</li>
+<li>Random number and number of reactions received: while we provide the service</li>
+<li>Notification details: while we provide the service. If you turn notifications off in the app settings, the token used for reaction notifications is deleted, and our notification server keeps the token marked as not receiving notifications.</li>
+<li>Crash reports: 90 days</li>
+<li>Usage statistics and advertising information: according to Google's policies and retention settings</li>
+</ul>
+<h2>3. Companies that process information for us</h2>
+<table>
+<tr><th>Company and country</th><th>What it does</th></tr>
+<tr><td>Google Firebase<br>South Korea (posts, reactions, notification tokens), United States<br><a href="https://firebase.google.com/support/privacy">Privacy information</a></td><td>Stores posts and reactions, sends notifications, usage statistics, crash reports</td></tr>
+<tr><td>Supabase<br>Singapore<br><a href="https://supabase.com/privacy">Privacy information</a></td><td>Stores notification token, phone type, language and time zone. Provides the list of our other apps in settings</td></tr>
+<tr><td>Google AdMob<br>United States<br><a href="https://policies.google.com/privacy">Privacy information</a></td><td>Shows ads</td></tr>
+<tr><td>Apple, Google Play<br>United States<br><a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></td><td>Coffee support payments</td></tr>
+</table>
+<p>We do not give information to anyone else unless the law requires it.</p>
+<h2>4. What you can do</h2>
+<ul>
+<li>Delete your shouted posts at any time from your posts.</li>
+<li>Turn notifications off in the app settings.</li>
+<li>Turn off ad tracking or delete your advertising identifier in your phone settings.</li>
+<li>Delete the app to remove the information stored on your phone.</li>
+<li>Email us to ask to see or delete stored information.</li>
+</ul>
+<h2>5. Privacy contact</h2>
+<p>Jeongsu Park (CLPAK)<br><a href="mailto:clpak@clpak.dev">clpak@clpak.dev</a></p>
+<h2>6. Changes to this policy</h2>
+<p>If this policy changes, we will tell you in the app before the change takes effect.</p>
+<p class="date">Effective: January 8, 2027 (previous policy effective: January 1, 2026)</p>
+</article>
+<article id="es" lang="es">
+<h1>Política de privacidad de Bosque de Bambú</h1>
+<p>Bosque de Bambú es una app anónima sin registro. No pedimos tu nombre, correo electrónico ni teléfono.</p>
+<h2>1. Información que tratamos</h2>
+<ul>
+<li><strong>Publicaciones que gritas</strong><br>Guardamos en nuestro servidor el texto, la hora y un número aleatorio creado por la app, y mostramos el texto a otras personas.</li>
+<li><strong>Publicaciones que entierras</strong><br>El texto no se guarda en tu teléfono ni en ningún servidor. Solo sumamos uno al total de publicaciones enterradas.</li>
+<li><strong>Número aleatorio creado por la app</strong><br>Se crea la primera vez que usas la app. Sirve para reconocer tus publicaciones y evitar reacciones repetidas. No es el identificador físico de tu teléfono.</li>
+<li><strong>Reacciones y denuncias</strong><br>Guardamos a qué publicaciones reaccionaste o cuáles denunciaste, y cuántas reacciones recibiste, junto con el número aleatorio.</li>
+<li><strong>Datos para notificaciones</strong><br>Si permites las notificaciones, guardamos el token de notificación, el tipo de teléfono (iOS o Android), el idioma y la zona horaria para enviarlas. Si no las permites, no guardamos estos datos.</li>
+<li><strong>Estadísticas de uso</strong><br>Para mejorar la app recogemos si escribiste una publicación y su longitud, el número de las publicaciones que ves, el tipo de reacción que eliges, los anuncios que ves, el café que eliges, las pantallas que visitas, el modelo del dispositivo y el sistema operativo, el idioma y la región aproximada. No se envía el texto de tus publicaciones.</li>
+<li><strong>Informes de errores</strong><br>Si la app se cierra o falla, envía los detalles del error, la hora, el modelo y estado del dispositivo y la versión de la app para que podamos corregirlo.</li>
+<li><strong>Información publicitaria</strong><br>Para mostrar anuncios se usan el identificador de publicidad, la dirección IP, datos del dispositivo y los anuncios vistos o pulsados. En iPhone, el identificador de publicidad solo se usa si permites el seguimiento.</li>
+<li><strong>Pagos</strong><br>El apoyo con un café lo procesa App Store o Google Play. No recibimos datos de pago como el número de tarjeta.</li>
+</ul>
+<h2>2. Cuánto tiempo la guardamos</h2>
+<ul>
+<li>Publicaciones que gritas: dejan de verse en la app a las 24 horas y normalmente se borran del servidor durante el día siguiente. Puedes borrar las tuyas antes.</li>
+<li>Reacciones y denuncias: se borran junto con la publicación. Algunos registros sin texto pueden conservarse más tiempo.</li>
+<li>Número aleatorio y cantidad de reacciones recibidas: mientras ofrezcamos el servicio</li>
+<li>Datos para notificaciones: mientras ofrezcamos el servicio. Si desactivas las notificaciones en los ajustes de la app, se borra el token usado para avisar de reacciones, y nuestro servidor de notificaciones conserva el token marcado para no recibirlas.</li>
+<li>Informes de errores: 90 días</li>
+<li>Estadísticas de uso e información publicitaria: según las políticas y la configuración de conservación de Google</li>
+</ul>
+<h2>3. Empresas que tratan la información por nosotros</h2>
+<table>
+<tr><th>Empresa y país</th><th>Qué hace</th></tr>
+<tr><td>Google Firebase<br>Corea del Sur (publicaciones, reacciones, tokens de notificación), Estados Unidos<br><a href="https://firebase.google.com/support/privacy">Información de privacidad</a></td><td>Guarda publicaciones y reacciones, envía notificaciones, estadísticas de uso, informes de errores</td></tr>
+<tr><td>Supabase<br>Singapur<br><a href="https://supabase.com/privacy">Información de privacidad</a></td><td>Guarda el token de notificación, el tipo de teléfono, el idioma y la zona horaria. Ofrece la lista de nuestras otras apps en los ajustes</td></tr>
+<tr><td>Google AdMob<br>Estados Unidos<br><a href="https://policies.google.com/privacy">Información de privacidad</a></td><td>Muestra anuncios</td></tr>
+<tr><td>Apple, Google Play<br>Estados Unidos<br><a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a></td><td>Pagos de apoyo con un café</td></tr>
+</table>
+<p>No damos información a nadie más, salvo cuando la ley lo exija.</p>
+<h2>4. Qué puedes hacer</h2>
+<ul>
+<li>Borrar en cualquier momento las publicaciones que gritaste, desde tus publicaciones.</li>
+<li>Desactivar las notificaciones en los ajustes de la app.</li>
+<li>Desactivar el seguimiento publicitario o borrar tu identificador de publicidad en los ajustes del teléfono.</li>
+<li>Eliminar la app para borrar la información guardada en tu teléfono.</li>
+<li>Escribirnos para pedir ver o borrar la información guardada.</li>
+</ul>
+<h2>5. Contacto de privacidad</h2>
+<p>Jeongsu Park (CLPAK)<br><a href="mailto:clpak@clpak.dev">clpak@clpak.dev</a></p>
+<h2>6. Cambios en esta política</h2>
+<p>Si esta política cambia, te avisaremos en la app antes de que el cambio entre en vigor.</p>
+<p class="date">En vigor desde: 8 de enero de 2027 (política anterior: 1 de enero de 2026)</p>
+</article>
 </body>
 </html>
